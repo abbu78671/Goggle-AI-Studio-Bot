@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Gemini Advanced AI Studio",
+  "description": "A comprehensive AI studio application powered by the Gemini API. Create, edit, and analyze content with text, images, audio, and video using cutting-edge models. A powerful alternative to Google AI Studio.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
